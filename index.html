@@ -13,16 +13,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#f7f8fa">
     <title>拾用 - 常用工具与项目入口</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/home.css">
-    <script src="assets/vendor/Sortable.min.js" defer></script>
-    <script src="assets/home.js" defer></script>
+    <link rel="icon" href="assets/favicon.svg?v=cf9f42ef" type="image/svg+xml">
+    <link rel="stylesheet" href="assets/home.css?v=08b183b8">
+    <script src="assets/vendor/Sortable.min.js?v=6d0a831f" defer></script>
+    <script src="assets/home.js?v=f0cb5a23" defer></script>
 </head>
 <body>
     <div class="container">
         <header class="header">
             <a class="logo" href="./" aria-label="拾用首页">
-                <img src="assets/favicon.svg" width="40" height="40" alt="">
+                <img src="assets/favicon.svg?v=cf9f42ef" width="40" height="40" alt="">
                 <span>拾用</span>
             </a>
         </header>
@@ -31,72 +31,72 @@
                 <h1>常用工具 <span class="tool-count" aria-label="9 个工具">09</span></h1>
                 <div class="order-actions" hidden>
                     <button class="icon-button" id="resetOrder" type="button" aria-label="恢复默认排序" data-tooltip="恢复默认排序" hidden>
-                        <svg aria-hidden="true"><use href="assets/icons.svg#rotate-ccw"></use></svg>
+                        <svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#rotate-ccw"></use></svg>
                     </button>
                     <button class="icon-button" id="sortToggle" type="button" aria-pressed="false" aria-label="调整排序" data-tooltip="调整排序">
-                        <svg class="sort-icon" aria-hidden="true"><use href="assets/icons.svg#sliders-horizontal"></use></svg>
-                        <svg class="done-icon" aria-hidden="true"><use href="assets/icons.svg#check"></use></svg>
+                        <svg class="sort-icon" aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#sliders-horizontal"></use></svg>
+                        <svg class="done-icon" aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#check"></use></svg>
                     </button>
                 </div>
             </div>
             <ul class="grid" id="toolGrid" aria-label="工具列表">
                 <li class="card" data-tool-id="text2pic" style="--accent:#2563eb;--tint:#edf3ff">
                     <a class="tool-link" href="tools/text2pic.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#image"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#image"></use></svg></span>
                         <span class="tool-text"><strong>Text2Pic</strong><small>文本转图片</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="colorpicker" style="--accent:#b7476c;--tint:#fcedf2">
                     <a class="tool-link" href="tools/colorpicker.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#palette"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#palette"></use></svg></span>
                         <span class="tool-text"><strong>Color Picker</strong><small>颜色选择器</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="jsonparse" style="--accent:#208264;--tint:#eaf6ef">
                     <a class="tool-link" href="tools/jsonparse.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#braces"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#braces"></use></svg></span>
                         <span class="tool-text"><strong>JSON Parse</strong><small>JSON 格式化</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="keyboard-mouse" style="--accent:#586176;--tint:#eef0f5">
-                    <a class="tool-link" href="https://github.com/zhoujiajun88/keyboard_mouse" target="_blank" rel="noopener noreferrer" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#mouse-pointer-2"></use></svg></span>
+                    <a class="tool-link" href="https://github.com/zmailday/keyboard_mouse" target="_blank" rel="noopener noreferrer" draggable="false">
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#mouse-pointer-2"></use></svg></span>
                         <span class="tool-text"><strong>Keyboard Mouse</strong><small>键盘模拟鼠标</small></span>
-                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#arrow-up-right"></use></svg>
                         <span class="sr-only">（GitHub，在新标签页打开）</span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="keyboard-swap" style="--accent:#936423;--tint:#faf3e7">
-                    <a class="tool-link" href="https://github.com/zhoujiajun88/keyboard_swap" target="_blank" rel="noopener noreferrer" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#keyboard"></use></svg></span>
+                    <a class="tool-link" href="https://github.com/zmailday/keyboard_swap" target="_blank" rel="noopener noreferrer" draggable="false">
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#keyboard"></use></svg></span>
                         <span class="tool-text"><strong>Keyboard Swap</strong><small>交换键盘键位</small></span>
-                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#arrow-up-right"></use></svg>
                         <span class="sr-only">（GitHub，在新标签页打开）</span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="emptychar" style="--accent:#217d89;--tint:#e9f5f6">
                     <a class="tool-link" href="tools/empty.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#text-cursor-input"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#text-cursor-input"></use></svg></span>
                         <span class="tool-text"><strong>EmptyChar</strong><small>插入空白字符</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="answer-book" style="--accent:#9b3f35;--tint:#f9eeea">
                     <a class="tool-link" href="tools/answer_book.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#book-open"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#book-open"></use></svg></span>
                         <span class="tool-text"><strong>The Book of Answers</strong><small>答案之书</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="wmp-xp-visualizations" style="--accent:#5948b2;--tint:#f0eefb">
                     <a class="tool-link" href="tools/wmp-xp-visualizations.html" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#audio-lines"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#audio-lines"></use></svg></span>
                         <span class="tool-text"><strong>XP Media Visualizations</strong><small>XP 音频可视化效果</small></span>
                     </a>
                 </li>
                 <li class="card" data-tool-id="0lk-countdown" style="--accent:#266ea3;--tint:#ebf4fb">
                     <a class="tool-link" href="https://0.0lk.top/" target="_blank" rel="noopener noreferrer" draggable="false">
-                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg#timer"></use></svg></span>
+                        <span class="tool-icon"><svg aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#timer"></use></svg></span>
                         <span class="tool-text"><strong>0lk Countdown</strong><small>倒数日徽标</small></span>
-                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg#arrow-up-right"></use></svg>
+                        <svg class="external-icon" aria-hidden="true"><use href="assets/icons.svg?v=09b2a2e1#arrow-up-right"></use></svg>
                         <span class="sr-only">（在新标签页打开）</span>
                     </a>
                 </li>
@@ -107,8 +107,6 @@
             <span class="copyright">© 2025 - 2026 拾用</span>
             <div class="friends">
                 <a href="https://ixiaozhi.com" target="_blank" rel="noopener noreferrer">ixiaozhi</a>
-                <span aria-hidden="true">/</span>
-                <a href="https://mail.zhoujiajun.com" target="_blank" rel="noopener noreferrer">mail</a>
             </div>
         </footer>
     </div>

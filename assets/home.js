@@ -40,6 +40,9 @@
         // A malformed or unavailable cookie must not hide the directory.
     }
 
+    const iconUse = document.querySelector('use[href^="assets/icons.svg"]');
+    const iconsSprite = iconUse ? iconUse.getAttribute('href').split('#')[0] : 'assets/icons.svg';
+
     function iconButton(icon, label, className) {
         const button = document.createElement('button');
         button.type = 'button';
@@ -49,7 +52,7 @@
         const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
         svg.setAttribute('aria-hidden', 'true');
         const use = document.createElementNS('http://www.w3.org/2000/svg', 'use');
-        use.setAttribute('href', `assets/icons.svg#${icon}`);
+        use.setAttribute('href', `${iconsSprite}#${icon}`);
         svg.appendChild(use);
         button.appendChild(svg);
         return button;
